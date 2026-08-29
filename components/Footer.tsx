@@ -1,45 +1,16 @@
-import {
-  Bot,
-  Code2,
-  ExternalLink,
-  Github,
-  GraduationCap,
-  Globe,
-  Heart,
-  Instagram,
-  Linkedin,
-  Mail,
-  Music2,
-  Pin,
-  PlayCircle,
-  Sprout,
-  Terminal,
-  Wrench,
-  type LucideIcon,
-} from "lucide-react";
+import { personalInfo } from "@/data/portfolio";
+import { SocialLinks } from "@/components/SocialLinks";
 
-// Naya icon chahiye ho to yahan import karke is map mein add kar do, phir
-// data/portfolio.ts mein wahi naam string ki tarah use karo.
-export const iconMap: Record<string, LucideIcon> = {
-  Bot,
-  Code2,
-  ExternalLink,
-  Github,
-  GraduationCap,
-  Globe,
-  Heart,
-  Instagram,
-  Linkedin,
-  Mail,
-  Music2,
-  Pin,
-  PlayCircle,
-  Sprout,
-  Terminal,
-  Wrench,
-};
-
-export function Icon({ name, className }: { name: string; className?: string }) {
-  const LucideIconComponent = iconMap[name] ?? Code2;
-  return <LucideIconComponent className={className} aria-hidden="true" />;
+export function Footer() {
+  return (
+    <footer className="border-t border-border px-6 py-10">
+      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 sm:flex-row">
+        <p className="font-mono text-sm text-foreground-muted">
+          &copy; {new Date().getFullYear()} {personalInfo.name}. Built with
+          Next.js &amp; a lot of coffee.
+        </p>
+        <SocialLinks />
+      </div>
+    </footer>
+  );
 }

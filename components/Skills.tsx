@@ -38,7 +38,7 @@ export function Skills() {
                     </div>
                     <div className="h-1.5 w-full overflow-hidden rounded-full bg-border">
                       <div
-                        className="h-full rounded-full bg-linear-to-r from-thulian to-teal"
+                        className="h-full rounded-full bg-gradient-to-r from-thulian to-teal"
                         style={{ width: `${skill.level}%` }}
                       />
                     </div>

@@ -1,32 +1,35 @@
-"use client";
+import { personalInfo } from "@/data/portfolio";
+import { Icon } from "@/components/icon-map";
 
-import { useEffect, useState } from "react";
-import { useTheme } from "next-themes";
-import { Moon, Sun } from "lucide-react";
-
-export function ThemeToggle() {
-  const { resolvedTheme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-
-  // Avoid hydration mismatch — theme is only known client-side.
-  // This is the standard next-themes-recommended pattern.
-  // eslint-disable-next-line react-hooks/set-state-in-effect
-  useEffect(() => setMounted(true), []);
-
-  if (!mounted) {
-    return <div className="h-10 w-10" aria-hidden="true" />;
-  }
-
-  const isDark = resolvedTheme === "dark";
-
+export function About() {
   return (
-    <button
-      type="button"
-      onClick={() => setTheme(isDark ? "light" : "dark")}
-      aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
-      className="flex h-10 w-10 items-center justify-center rounded-full border border-border bg-card text-foreground transition-transform hover:scale-105 hover:text-accent"
-    >
-      {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
-    </button>
+    <section id="about" className="px-6 py-24">
+      <div className="mx-auto max-w-4xl">
+        <p className="mb-2 font-mono text-sm text-teal">01 · about</p>
+        <h2 className="font-display text-4xl font-semibold text-foreground">
+          A little about me
+        </h2>
+
+        <div className="mt-10 space-y-5 text-lg leading-relaxed text-foreground-muted">
+          {personalInfo.bio.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
+
+        <div className="mt-10 flex flex-wrap gap-4">
+          {personalInfo.funFacts.map((fact) => (
+            <div
+              key={fact.label}
+              className="flex items-center gap-3 rounded-2xl border border-border bg-card px-5 py-3"
+            >
+              <Icon name={fact.icon} className="h-5 w-5 text-accent" />
+              <span className="font-mono text-sm text-foreground">
+                {fact.label}
+              </span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 }

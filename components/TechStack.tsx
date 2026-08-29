@@ -1,16 +1,28 @@
-import { personalInfo } from "@/data/portfolio";
-import { SocialLinks } from "@/components/SocialLinks";
+import { techStack as techStackBadges } from "@/data/portfolio";
 
-export function Footer() {
+export function TechStack() {
   return (
-    <footer className="border-t border-border px-6 py-10">
-      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 sm:flex-row">
-        <p className="font-mono text-sm text-foreground-muted">
-          &copy; {new Date().getFullYear()} {personalInfo.name}. Built with
-          Next.js &amp; a lot of coffee.
-        </p>
-        <SocialLinks />
+    <section className="px-6 py-16">
+      <div className="mx-auto max-w-5xl text-center">
+        <p className="mb-2 font-mono text-sm text-teal">tech stack</p>
+        <h2 className="font-display text-3xl font-semibold text-foreground">
+          Tools I&apos;ve worked with
+        </h2>
+
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+          {techStackBadges.map((tech) => (
+            // These are externally-hosted, dynamically-sized SVG badges from
+            // shields.io — next/image's optimizer doesn't apply here.
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              key={tech.name}
+              src={tech.badge}
+              alt={tech.name}
+              className="h-7 rounded-md transition-transform hover:scale-110"
+            />
+          ))}
+        </div>
       </div>
-    </footer>
+    </section>
   );
 }

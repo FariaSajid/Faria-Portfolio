@@ -8,17 +8,17 @@
 
 export const personalInfo = {
   name: "Faria Sajid",
-  role: "Frontend Developer & CS Student",
-  tagline: "I build interfaces with the same care I put into a crochet stitch — one deliberate loop at a time.",
+  role: "Frontend Developer & IT Student",
+  tagline: "I build interfaces with the same care I put into a crochet stitch, one deliberate loop at a time.",
   location: "Pakistan (Remote friendly)",
   email: "fariasajid2007@gmail.com",
   whatsappNumber: "923219526786", // country code ke saath, bina + ya spaces ke
   profileImage: "/profile-sticker.png",
   resumeUrl: "/resume.pdf", // apna resume PDF public/ folder mein daal kar yahan link update karo
   bio: [
-    "I'm an Information Technology student with a deep interest in programming, problem-solving, and building things that actually work well — not just look good.",
+    "I'm an Information Technology student with a deep interest in programming, problem-solving, and building things that actually work well, not just look good.",
     "My foundation is in C++ and Data Structures & Algorithms, and I've since expanded into modern web development: React, TypeScript, and Next.js. I care equally about clean logic under the hood and a polished experience on screen.",
-    "When I'm not debugging something at 2am, I'm probably crocheting — turns out both hobbies reward patience and an eye for detail.",
+    "When I'm not debugging something at 2am, I'm probably crocheting which turns out both hobbies reward patience and an eye for detail.",
   ],
   funFacts: [
     { icon: "Code2", label: "10+ projects built" },
@@ -46,6 +46,7 @@ export const skillCategories = [
     icon: "Terminal",
     skills: [
       { name: "C++", level: 90 },
+      { name: "Python", level: 40 },
       { name: "Data Structures & Algorithms", level: 85 },
       { name: "Object-Oriented Programming", level: 88 },
     ],
@@ -156,10 +157,11 @@ export const projects: Project[] = [
   {
     title: "Previous Portfolio",
     description:
-      "My earlier personal portfolio — built with vanilla HTML, CSS, and JavaScript before moving on to React and TypeScript.",
+      "My earlier personal portfolio: built with vanilla HTML, CSS, and JavaScript before moving on to React and TypeScript.",
     image: "/projects/previous-portfolio.png",
     category: "web",
     tech: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "https://fariasajid.github.io/",
     codeUrl: "https://github.com/FariaSajid/fariasajid.github.io",
   },
   {
@@ -225,7 +227,7 @@ export const projects: Project[] = [
     featured: true,
   },
 
-  // ---------------- C++ (7) ----------------
+  // ---------------- C++ (8) ----------------
   {
     title: "University Course Registration System",
     description:
@@ -233,7 +235,7 @@ export const projects: Project[] = [
     image: "/projects/course-registration.png",
     category: "cpp",
     tech: ["C++", "OOP", "File Handling"],
-    codeUrl: "https://github.com/FariaSajid/CPP_Projects",
+    codeUrl: "https://github.com/FariaSajid/Course-Registration-System",
     featured: true,
   },
   {
@@ -283,5 +285,13 @@ export const projects: Project[] = [
     category: "cpp",
     tech: ["C++", "DSA"],
     codeUrl: "https://github.com/FariaSajid/CPP_Projects/blob/main/Memory_Card_Game.cpp",
+  },
+  {
+    title: "Rock Paper Scissor Game",
+    description: "Created a simple game with player turns and win condition logic.",
+    image: "/projects/rock-paper-scissors.png",
+    category: "cpp",
+    tech: ["C++", "OOP", "DSA"],
+    codeUrl: "https://github.com/FariaSajid/CPP_Projects/blob/main/Rock_Paper_Scissors.cpp",
   },
 ];
