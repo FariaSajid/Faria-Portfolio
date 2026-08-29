@@ -18,7 +18,7 @@ export function Hero() {
 
       <div className="mx-auto grid max-w-6xl items-center gap-16 md:grid-cols-2">
         {/* Left: intro text */}
-        <div>
+        <div className="min-w-0"> 
           <p className="mb-4 font-mono text-sm text-teal">
             <span className="text-dusty-rose">const</span> greeting = &quot;hey, I&apos;m&quot;;
           </p>
@@ -52,7 +52,7 @@ export function Hero() {
         </div>
 
         {/* Right: signature "stitched code editor" card with photo sticker */}
-        <div className="relative float-thread">
+        <div className="relative float-thread min-w-0">
           {/* profile photo, stuck on like a real laptop sticker */}
           <div className="absolute -top-8 -right-4 z-10 w-28 rotate-[9deg] sm:w-32 md:-right-8 md:w-36">
             <Image
