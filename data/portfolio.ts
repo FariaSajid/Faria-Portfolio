@@ -153,7 +153,7 @@ export interface Project {
 }
 
 export const projects: Project[] = [
-  // ---------------- WEB DEVELOPMENT (6) ----------------
+  // ---------------- WEB DEVELOPMENT (7) ----------------
   {
     title: "Previous Portfolio",
     description:
@@ -174,6 +174,16 @@ export const projects: Project[] = [
     liveUrl: "https://fariasajid.github.io/autocarservicecenter.github.io/",
     codeUrl: "https://github.com/FariaSajid/autocarservicecenter.github.io",
     featured: true,
+  },
+  {
+    title: "Bijli Track",
+    description:
+      "A free, private electricity-usage tracker. See your estimated bill, and get warned before you cross into a costlier tariff slab.",
+    image: "/projects/bijlitrack.jpg",
+    category: "web",
+    tech: ["React", "Typescript", "TailwindCSS", "Next.js"],
+    liveUrl: "https://bijli-track.vercel.app/",
+    codeUrl: "https://github.com/FariaSajid/bijli-track",
   },
   {
     title: "Happy Birthday Website",
