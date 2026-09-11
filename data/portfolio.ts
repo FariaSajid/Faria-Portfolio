@@ -153,7 +153,7 @@ export interface Project {
 }
 
 export const projects: Project[] = [
-  // ---------------- WEB DEVELOPMENT (7) ----------------
+  // ---------------- WEB DEVELOPMENT (8) ----------------
   {
     title: "Previous Portfolio",
     description:
@@ -174,6 +174,16 @@ export const projects: Project[] = [
     liveUrl: "https://fariasajid.github.io/autocarservicecenter.github.io/",
     codeUrl: "https://github.com/FariaSajid/autocarservicecenter.github.io",
     featured: true,
+  },
+  {
+    title: "Shan Sweets & Bakers",
+    description:
+      "A rich, elegant website for Shan Sweets & Bakers, Google Maps embeded and WhatsApp deep links",
+    image: "/projects/shan-sweets-bakers.jpg",
+    category: "web",
+    tech: ["React", "Typescript", "TailwindCSS", "Next.js"],
+    liveUrl: "https://shan-sweets-bakers.vercel.app/",
+    codeUrl: "https://github.com/FariaSajid/Shan-Sweets-Bakers",
   },
   {
     title: "Bijli Track",

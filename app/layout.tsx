@@ -3,7 +3,7 @@ import { ThemeProvider } from "@/components/ThemeProvider";
 import { personalInfo } from "@/data/portfolio";
 import "./globals.css";
 
-const siteUrl = "https://fariasajid.github.io";
+const siteUrl = "https://fariasajid.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
